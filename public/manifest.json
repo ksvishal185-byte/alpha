@@ -1,0 +1,16 @@
+{
+  "name": "Silver Lake Angler",
+  "short_name": "Silver Lake",
+  "description": "Open-world 3D lake fishing game with Level 11 upgrades, City & Forest Lakes, $1T Ultra Legendary tier, and real-time multiplayer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#082032",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Red_Hoodie_Survivor_Character_Sheet_f60deb37.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

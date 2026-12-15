@@ -1,0 +1,6 @@
+{
+  "name": "Echo Voice Assistant",
+  "description": "A real-time AI voice assistant with live streaming speech, voice selection, and conversation transcripts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
